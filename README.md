@@ -19,7 +19,6 @@ My solution uses JavaScript's Fetch API with async/await to retrieve posts from 
 
 6. **Responsive Design:** I used CSS Grid and media queries to make the dashboard responsive and user-friendly across different screen sizes.
    
-##########################
 **Challenges and Learnings:**
 
 One important consideration was handling asynchronous API responses and ensuring the application displayed appropriate feedback during loading, successful requests, and failures. I used JavaScript's textContent and DOM creation methods to safely display API data.

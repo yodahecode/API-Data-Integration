@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="css/apidataintegration.css">
+    <title>API Data Integration</title>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1> Dashboard for posts.</h1>
+        <p> Display posts find from API Data Integration. </p>
+    </header>
+    <!-- This is an input text box for typing a title name to search a post by its title -->
+    <div class="search-container">
+        <input type="text" name="" id="searchInput" placeholder="Search posts by title...">
+    </div>
+    <!-- This is a place to indicate the application is loading -->
+    <div id="loading" class="loading"> Loading... </div>
+
+    <!-- This is a place to display error messages -->
+    <div id="error" class="error"> </div>
+
+    <!-- Counts the number of post -->
+    <div id="postCount" class="post-count"> </div>
+
+    <!--Dynamically displays all the posts or search post  -->
+    <div id="postsContainer" class="posts-container"> </div>
+
+</div>
+<!-- importing exteral javascript implementation -->
+<script src="js/apidataintegration.js"></script>
+</body>
+</html>
